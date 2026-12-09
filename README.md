@@ -1,4 +1,4 @@
-# WTFTD - War Thunder Full Test Drive
+# WTFTD - War Thunder Full Test Drive / GO CHECK OUT THE OG THIS IS FOR MY OWN TESTING 
 
 > **Beta** - it works, but some features are still untested in game (see *Known limits*). Feedback and bug
 > reports are welcome in the issues.
